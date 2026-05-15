@@ -1,0 +1,25 @@
+# Caches Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Environnements virtuels
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Stockage Local Infrastructure Docker (Ne pas committer)
+.minio/
+.qdrant/
+*.db
+*.parquet
+
+# IDE
+.idea/
+.vscode/
+
+# Systèmes
+.DS_Store
+Thumbs.db

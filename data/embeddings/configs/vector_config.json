@@ -1,0 +1,11 @@
+{
+  "collection_name": "it_incidents_embeddings",
+  "vector_size": 384,
+  "distance_metric": "Cosine",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "index_fields": [
+    "ticket_id",
+    "category",
+    "priority"
+  ]
+}

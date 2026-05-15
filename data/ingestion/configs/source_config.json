@@ -1,0 +1,14 @@
+{
+  "source_name": "it_parc_management",
+  "version": "1.0.0",
+  "format": "jsonl",
+  "endpoints": {
+    "tickets_incidents": "/api/v1/logs/tickets",
+    "infrastructure_metrics": "/api/v1/logs/infra"
+  },
+  "ingestion_settings": {
+    "batch_size": 100,
+    "target_bucket": "project-bronze",
+    "prefix": "raw_it_tickets"
+  }
+}

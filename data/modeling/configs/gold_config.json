@@ -1,0 +1,32 @@
+{
+  "analytics_name": "it_sla_and_performance",
+  "version": "1.0.0",
+  "source_bucket": "project-silver",
+  "target_bucket": "project-gold",
+  "sla_thresholds_min": {
+    "Reseau": {
+      "Critique": 60,
+      "Haute": 120,
+      "Moyenne": 240,
+      "Basse": 480
+    },
+    "Materiel": {
+      "Critique": 120,
+      "Haute": 240,
+      "Moyenne": 480,
+      "Basse": 1440
+    },
+    "Logiciel": {
+      "Critique": 90,
+      "Haute": 180,
+      "Moyenne": 360,
+      "Basse": 720
+    },
+    "Securite": {
+      "Critique": 30,
+      "Haute": 60,
+      "Moyenne": 120,
+      "Basse": 240
+    }
+  }
+}

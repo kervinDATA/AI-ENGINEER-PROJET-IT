@@ -1,0 +1,27 @@
+{
+  "pipeline_name": "bronze_to_silver_it_tickets",
+  "version": "1.0.0",
+  "source_bucket": "project-bronze",
+  "target_bucket": "project-silver",
+  "schema": {
+    "required_columns": [
+      "ticket_id",
+      "tech_id",
+      "timestamp",
+      "category",
+      "priority",
+      "resolution_time_min",
+      "description"
+    ],
+    "cast_types": {
+      "ticket_id": "string",
+      "tech_id": "string",
+      "category": "string",
+      "priority": "string"
+    }
+  },
+  "cleaning_rules": {
+    "drop_duplicates_by": "ticket_id",
+    "standardize_datetime": true
+  }
+}
